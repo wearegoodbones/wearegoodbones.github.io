@@ -1460,9 +1460,6 @@ const generateContractHtml = (data, signatureUrl) => {
               <li><strong>第十一條（履約保障）：</strong>預收費用達主管機關規定之履約保障門檻時，乙方依相關規定辦理。</li>
               <li><strong>第十二條（其他約定）：</strong>本約定未盡事項，依主管機關公告之寵物美容服務定型化契約及相關法令辦理。因本契約所生爭議，雙方同意以依法有管轄權之法院為處理。</li>
             </ol>
-            <div style="background:#FDF6F3; padding:12px; border:1px solid #DBA58B; border-radius:10px; margin-top:12px; font-weight:bold; color:#DBA58B; font-size:11px;">
-              非24小時照護聲明：本人知悉尾尾道來寵物俱樂部無夜間駐店人員。若寵物於夜間無人時段發生突發狀況，店家可能無法即時發現或處置，本人願意承擔此風險。
-            </div>
             <div style="background:#FAF8F5; padding:12px; border-radius:8px; border:1px solid #DDD6CE; margin-top:12px; font-size:11px; color:#B5A89C;">
               ■ 經甲乙雙方合意約定，由甲方即時閱讀理解本契約內容並簽署。<br>
               ■ 經甲方本人已確認預計接回時間與服務金額無誤，並同意上述條款。
@@ -4584,7 +4581,7 @@ if ('serviceWorker' in navigator) {
             }
         }).catch(() => {
             // 如果 getRegistration 失敗，直接註冊
-            navigator.serviceWorker.register('/sw.js?v=33').then(reg => {
+            navigator.serviceWorker.register('/sw.js?v=34').then(reg => {
                 if (reg.waiting) {
                     showUpdateUIWithDebounce(reg.waiting);
                 }
